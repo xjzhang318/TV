@@ -1,33 +1,35 @@
 🕘️更新时间,#genre#
-2026-12-06 11:06:20,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
+2026-12-07 02:39:29,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 
 📺央视频道,#genre#
 
 💰央视付费频道,#genre#
 
 📡卫视频道,#genre#
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
+浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8$订阅源
 
 🏠广东频道,#genre#
 
 🌊港·澳·台,#genre#
+凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
+凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
 凤凰中文,http://cc.123.rr.kg/163189/fhzw$订阅源
 凤凰中文,http://cc.123.rr.kg/163189/fhzw$订阅源
+凤凰资讯,http://cdn5.163189.xyz/163189/fhzx$订阅源
 凤凰资讯,http://cc.123.rr.kg/163189/fhzx$订阅源
+凤凰香港,http://cdn5.163189.xyz/163189/fhhk$订阅源
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
 
 🎬电影频道,#genre#
 天映经典,http://cdn5.163189.xyz/163189/ccm2$订阅源
-天映经典,http://cdn5.163189.xyz/163189/ccm2$订阅源
-东森洋片,https://epg.pw/stream/3c88da979f696eed7a0c30ab17d5f29bfe41bcfb61d702b66af059ca81d61d18.m3u8$订阅源
-东森洋片,https://epg.pw/stream/3c88da979f696eed7a0c30ab17d5f29bfe41bcfb61d702b66af059ca81d61d18.m3u8$订阅源
 
 🎥咪咕直播,#genre#
 
 🏀体育频道,#genre#
-足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
 
 🪁动画频道,#genre#
 海绵宝宝,https://live.metshop.top/douyu/3949681$订阅源
