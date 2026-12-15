@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-14 09:43:10,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-15 15:27:47,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -8,12 +8,15 @@ CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-1,http://go.kdsvip.top/ysp/cctv1$订阅源
 CCTV-2,http://cdn5.163189.xyz/163189/cctv2$订阅源
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM$订阅源
+CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?expire=1797583181&sign=21e31e7bff36f1183d49ed0048b6643d&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-2026121116394167776AAB5AEE3B592621-U1AuOM$订阅源
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
+CCTV-9,http://cdn5.163189.xyz/163189/cctv9$订阅源
 CCTV-12,http://cdn5.163189.xyz/163189/cctv12$订阅源
 CCTV-12,http://go.kdsvip.top/ysp/cctv12$订阅源
 CCTV-14,http://cdn5.163189.xyz/163189/cctv14$订阅源
@@ -64,7 +67,11 @@ TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
 
 🎬电影频道,#genre#
+纬来电影,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8$订阅源
+纬来电影,https://hrtv.118138.xyz/hr/57qs5p2l55S15b2x.m3u8$订阅源
+靖天映画,https://hrtv.118138.xyz/hr/6Z2W5aSp5pig55S7.m3u8$订阅源
 天映经典,http://cdn5.163189.xyz/163189/ccm2$订阅源
+东森洋片,https://hrtv.118138.xyz/hr/5Lic5qOu5rSL54mH.m3u8$订阅源
 
 🎥咪咕直播,#genre#
 
