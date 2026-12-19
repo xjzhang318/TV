@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-19 09:09:45,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-19 23:30:32,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -30,6 +30,9 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel011080Pnew.m3u8$订阅源
+北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
 安徽卫视,http://go.kdsvip.top/ysp/ahws$订阅源
@@ -41,6 +44,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 广西卫视,http://go.kdsvip.top/ysp/gxws$订阅源
 贵州卫视,http://go.kdsvip.top/ysp/gzws$订阅源
 海南卫视,http://go.kdsvip.top/ysp/hainws$订阅源
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
+河北卫视,https://event.pull.hebtv.com/live/live101.m3u8$订阅源
 河北卫视,http://go.kdsvip.top/ysp/hbws$订阅源
 吉林卫视,http://go.kdsvip.top/ysp/jlws$订阅源
 江西卫视,http://go.kdsvip.top/ysp/jxws$订阅源
@@ -63,14 +68,22 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 🌊港·澳·台,#genre#
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct4k/$订阅源
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct4k/$订阅源
+翡翠台,http://ktpremium.world:2095/live/80996723/20332/492383.ts$订阅源
+翡翠台,http://ktpremium.world:2095/live/80996723/20332/492383.ts$订阅源
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/$订阅源
+明珠台,http://ktpremium.world:2095/live/80996723/20332/492386.ts$订阅源
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
+凤凰中文,http://ktpremium.world:2095/live/80996723/20332/25984.ts$订阅源
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx$订阅源
+凤凰资讯,http://ktpremium.world:2095/live/80996723/20332/25985.ts$订阅源
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk$订阅源
+凤凰香港,http://ktpremium.world:2095/live/80996723/20332/492400.ts$订阅源
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
 
 🎬电影频道,#genre#
+靖天映画,http://ktpremium.world:2095/live/80996723/20332/900862.ts$订阅源
+靖天戏剧,http://ktpremium.world:2095/live/80996723/20332/918600.ts$订阅源
 天映经典,http://cdn5.163189.xyz/163189/ccm2$订阅源
 东森洋片,https://iptv.yang-1989.xyz/tw/sdstcq.m3u8$订阅源
 东森洋片,https://iptv.yang-1989.xyz/tw/sdstcq.m3u8$订阅源
@@ -79,8 +92,6 @@ TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe
 
 🏀体育频道,#genre#
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
-足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
-足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
 
 🪁动画频道,#genre#
 海绵宝宝,https://live.metshop.top/douyu/3949681$订阅源
