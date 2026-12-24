@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-24 10:20:54,http://cdn5.163189.xyz/163189/rthk33$订阅源
+2026-12-25 01:09:59,http://cdn5.163189.xyz/163189/rthk33$订阅源
 
 📺央视频道,#genre#
 CCTV-1,http://cdn5.163189.xyz/163189/rthk33$订阅源
@@ -13,6 +13,7 @@ CCTV-2,http://pull-hls-f11.douyincdn.com/media/stream-120582480369812140.m3u8?ex
 CCTV-3,http://cdn5.163189.xyz/163189/cctv3$订阅源
 CCTV-4,http://cdn5.163189.xyz/163189/cctv4$订阅源
 CCTV-4,http://go.kdsvip.top/ysp/cctv4$订阅源
+CCTV-5,http://go.kdsvip.top/ysp/cctv5$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 CCTV-6,http://go.kdsvip.top/ysp/cctv6$订阅源
 CCTV-7,http://go.kdsvip.top/ysp/cctv7$订阅源
@@ -32,6 +33,8 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
 浙江卫视,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
+浙江卫视,https://ali-xwl.cztv.com/live/channel01720Pnew.m3u8$订阅源
 北京卫视,http://go.kdsvip.top/ysp/bjws$订阅源
 湖北卫视,http://go.kdsvip.top/ysp/hubws$订阅源
 黑龙江卫视,http://go.kdsvip.top/ysp/hljws$订阅源
@@ -66,26 +69,43 @@ CCTV-17,http://go.kdsvip.top/ysp/cctv17$订阅源
 云南卫视,http://go.kdsvip.top/ysp/wnws$订阅源
 
 🏠广东频道,#genre#
+广东体育,http://cdn5.163189.xyz/163189/gdty$订阅源
+广州影视,http://r.jdshipin.com/sFw4S$订阅源
+广州影视,http://r.jdshipin.com/sFw4S$订阅源
 
 🌊港·澳·台,#genre#
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct4k/$订阅源
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct4k/$订阅源
+翡翠台,https://10.fast.hidns.vip/163189/fct/$订阅源
+翡翠台,https://10.fast.hidns.vip/163189/fct/$订阅源
+翡翠台,http://cdn5.163189.xyz/163189/hlfct$订阅源
+翡翠台,https://cdn.qd.je/163189.php?id=jade$订阅源
+翡翠台,https://cdn.qd.je/163189.php?id=jade$订阅源
 明珠台,https://cdn3.indevs.in/stream/tvb/mzt/$订阅源
 凤凰中文,http://cdn5.163189.xyz/163189/fhzw$订阅源
+凤凰中文,https://cdn.qd.je/163189.php?id=fhzw$订阅源
 凤凰资讯,http://cdn5.163189.xyz/163189/fhzx$订阅源
+凤凰资讯,https://cdn.qd.je/163189/fhzx$订阅源
 凤凰香港,http://cdn5.163189.xyz/163189/fhhk$订阅源
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
 TVBS亚洲,http://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8?zshijd$LR•IPV4『线路8』
+东森电影,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8$订阅源
+东森电影,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8$订阅源
 
 🎬电影频道,#genre#
 天映经典,http://cdn5.163189.xyz/163189/ccm2$订阅源
+东森电影,https://hrtv.118138.xyz/hr/5Lic5qOu55S15b2x.m3u8$订阅源
 东森洋片,https://iptv.yang-1989.xyz/tw/sdstcq.m3u8$订阅源
 东森洋片,https://iptv.yang-1989.xyz/tw/sdstcq.m3u8$订阅源
 
 🎥咪咕直播,#genre#
 
 🏀体育频道,#genre#
+CCTV-5,http://go.kdsvip.top/ysp/cctv5$订阅源
 CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
+广东体育,http://cdn5.163189.xyz/163189/gdty$订阅源
+足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
+足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8$订阅源
 
 🪁动画频道,#genre#
 浙江少儿,http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8$订阅源
@@ -93,6 +113,8 @@ CCTV-5+,http://go.kdsvip.top/ysp/cctv5p$订阅源
 海绵宝宝,https://live.metshop.top/douyu/3949681$订阅源
 中华小当家,https://live.metshop.top/huya/11342413$订阅源
 猫和老鼠,https://live.metshop.top/huya/11352879$订阅源
+猫和老鼠,https://lbds.us.ci/11352879$订阅源
+猫和老鼠,https://lbds.us.ci/11352879$订阅源
 经典动漫,https://www.goodiptv.club/yy/22777075$订阅源
 经典动漫,https://www.goodiptv.club/yy/22777075$订阅源
 蜡笔小新,https://live.metshop.top/bilibili/30837590$订阅源
@@ -114,12 +136,11 @@ CCTV-15,http://go.kdsvip.top/ysp/cctv15$订阅源
 三国演义,https://live.ottiptv.cc/huya/11602081$订阅源
 三国演义,https://live.metshop.top/huya/11602081$订阅源
 水浒传,https://live.ottiptv.cc/yy/1353873252$订阅源
-新白娘子传奇,https://live.ottiptv.cc/yy/1354490667$订阅源
 新白娘子传奇,https://lunbo.ottiptv.cc/yy/1354930969$订阅源
+新白娘子传奇,https://live.ottiptv.cc/yy/1354490667$订阅源
 新白娘子传奇,https://live.metshop.top/yy/1354490667$订阅源
-封神榜,https://lbds.us.ci/29465849$订阅源
-封神榜,https://lbds.us.ci/29465849$订阅源
 封神榜,https://live.ottiptv.cc/huya/29465849$订阅源
 封神榜,https://live.metshop.top/huya/29465849$订阅源
+封神榜,https://lbds.us.ci/29465849$订阅源
 射雕英雄传,https://live.ottiptv.cc/huya/23824164$订阅源
 射雕英雄传,https://live.metshop.top/huya/23824164$订阅源
